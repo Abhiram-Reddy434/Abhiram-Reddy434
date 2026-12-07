@@ -43,7 +43,7 @@ End-to-end exploratory analysis of a historical Bengaluru restaurant dataset, ex
 
 - **Data Cleaning & Deduplication:** Inspected **51,717** raw records in Python (Pandas), removed **31,112** analytical duplicates, and standardized rating, cost-for-two, and service fields into a validated **20,605-record** dataset.
 - **Key Analytical Findings:** Revealed that while **59.9%** of restaurants offer online ordering with minimal rating impact (**3.75 vs. 3.72**), table-booking venues command nearly 3x higher average cost for two (**₹1,305 vs. ₹450**) and a **+0.53-point** rating advantage (**4.18 vs. 3.65**).
-- **Interactive BI Reporting:** Built a three-page Power BI report (*Market Pulse*, *Ratings & Pricing*, and *Service, Cuisine & Explorer*) with dynamic slicers, KPI cards, and minimum-sample statistical thresholds to prevent small-sample bias.
+- **Interactive BI Reporting:** Built a three-page Power BI report (*Market Pulse*, *Ratings & Pricing*, and *Service, Cuisine & Explorer*) with dynamic slicers, KPI cards, and minimum-sample thresholds to improve the reliability of group comparisons.
 
 **[View Project Repository](https://github.com/Abhiram-Reddy434/zomato-restaurant-analysis)**
 
